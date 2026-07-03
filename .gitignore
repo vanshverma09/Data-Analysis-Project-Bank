@@ -1,0 +1,5 @@
+__pycache__/
+backend/venv/
+backend/mysql_data/
+backend/postgresql.zip
+.env

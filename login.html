@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VNexus | Access</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="spatial-login">
+    <div class="mesh-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="login-wrapper">
+        <div class="brand-huge">
+            <i class="fa-solid fa-fingerprint"></i> VNexus
+        </div>
+
+        <div id="role-selection" class="bento-login-panel active">
+            <h2>Select Profile</h2>
+            <p>Choose your workspace access level</p>
+            
+            <div class="role-grid">
+                <div class="role-box" onclick="selectRole('Admin')">
+                    <div class="role-icon"><i class="fa-solid fa-user-shield"></i></div>
+                    <h3>Admin</h3>
+                </div>
+                <div class="role-box" onclick="selectRole('Credit Officer')">
+                    <div class="role-icon"><i class="fa-solid fa-building-columns"></i></div>
+                    <h3>Credit Officer</h3>
+                </div>
+                <div class="role-box" onclick="selectRole('Branch Manager')">
+                    <div class="role-icon"><i class="fa-solid fa-store"></i></div>
+                    <h3>Branch Manager</h3>
+                </div>
+            </div>
+        </div>
+
+        <div id="login-form-container" class="bento-login-panel hidden">
+            <button class="back-pill" onclick="goBack()"><i class="fa-solid fa-chevron-left"></i></button>
+            <h2 id="login-title">Login</h2>
+            <p>Authenticate your credentials</p>
+            
+            <form id="login-form" onsubmit="handleLogin(event)">
+                <div class="glass-input">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="glass-input">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="glass-btn">
+                    <span>Authenticate</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="login.js"></script>
+</body>
+</html>
